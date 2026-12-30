@@ -38,7 +38,8 @@ for (j=1;j<26;j++){
     tourn[0][j] = 2 * multiple[j]  
 }
 for (i=1;i<13;i++){
-    for (j=0;j<26;j++){
+	tourn[i][1] = tourn[0][i]
+    for (j=2;j<26;j++){
         tourn[i][j] = tourn[0][i] * multiple[j]
     }                   
 }  
