@@ -43,6 +43,7 @@ for (i=1;i<13;i++){
         tourn[i][j] = tourn[0][i] * multiple[j]
     }                   
 }  
+console.log(tourn);
 // Reserves and admission fees for different levels
 reserve = [1e+05, 5e+05, 2e+06, 5e+06, 1.5e+07, 3.5e+07, 9e+07, 2e+08, 3.5e+08, 6e+08, 1.05e+09, 1.75e+09, 2.75e+09, 5.5e+09]
 
